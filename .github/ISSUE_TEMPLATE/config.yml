@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: SparkFun - Technical Assistance Webpage 🕵
-    url: https://www.sparkfun.com/technical_assistance
-    about: Troubleshooting tips and technical assistance resources
   - name: SparkFun Forum 📰
-    url: https://forum.sparkfun.com/
+    url: https://community.sparkfun.com
     about: Forum for SparkFun products - ask questions, find additional product information, etc.
